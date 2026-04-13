@@ -1,0 +1,217 @@
+id,name,rgb,is_trans
+0,Black,05131D,f
+1,Blue,0055BF,f
+2,Green,237841,f
+3,Dark Turquoise,008F9B,f
+4,Red,C91A09,f
+5,Dark Pink,C870A0,f
+6,Brown,583927,f
+7,Light Gray,9BA19D,f
+8,Dark Gray,6D6E5C,f
+9,Light Blue,B4D2E3,f
+10,Bright Green,4B9F4A,f
+11,Medium Turquoise,1498D7,f
+12,Salmon,F2705E,f
+13,Yellow,F2CD37,f
+14,White,FFFFFF,f
+15,Light Yellow,FFE380,f
+17,Aqua,ADC3C0,f
+18,Pink,FC97AC,f
+19,Tan,E4CD9E,f
+20,Lime,BBE90B,f
+21,Maersk Blue,54A9C8,f
+22,Dark Blue,003152,f
+23,Medium Blue,5A93DB,f
+24,Dark Green,184632,f
+25,Speckle Black-Silver,635F62,f
+26,Speckle Black-Gold,05131D,f
+27,Coral,FF698F,f
+28,Nougat,AA7D55,f
+29,Medium Nougat,AA7F54,f
+31,Medium Lime,C7D23C,f
+32,Lavender,E1D5ED,f
+33,Light Lavender,E1D5ED,f
+34,Medium Green,73DCA1,f
+35,Bright Pink,F45C40,f
+36,Dark Orange,A95500,f
+37,Very Light Orange,F3CF9B,f
+38,Dark Brown,352100,f
+39,Light Pink,FFC0CB,f
+40,Rust,B31004,f
+41,Very Light Gray,ABB3B2,f
+42,Sand Yellow,D7BA7D,f
+43,Earth Orange,FA9C1C,f
+44,Reddish Lilac,8E5597,f
+45,Sand Blue,6074A1,f
+46,Sand Green,A0BCAC,f
+47,Earth Blue,1B2A34,f
+48,Dark Tan,958A73,f
+49,Very Light Blue,C9E3F2,f
+50,Old Green,73B258,f
+51,Old Dark Blue,002346,f
+52,Medium Violet,9391E4,f
+53,Olive Green,9B9A5A,f
+54,Sand Violet,845E84,f
+55,Violet,4354A3,f
+56,Medium Orange,FFA70B,f
+57,Sky Blue,7DBFDD,f
+58,Dark Red,720E0F,f
+59,Dark Blue-Violet,22409A,f
+60,Medium Dark Flesh,CC702A,f
+61,Medium Brown,755945,f
+62,Sienna Brown,A04524,f
+63,Azure,078BC9,f
+64,Dark Azure,078BC9,f
+65,Bright Light Blue,9FC3E9,f
+66,Bright Light Yellow,FFF03A,f
+67,Medium Lavender,AC78BA,f
+68,Light Nougat,F6D7B3,f
+69,Dark Flesh,7C503A,f
+70,Reddish Brown,82422A,f
+71,Light Bluish Gray,AFB5C7,f
+72,Dark Bluish Gray,595D60,f
+73,Medium Blue-Violet,5F547D,f
+74,Light Orange,FFC700,f
+75,Flat Dark Gold,B4883E,f
+76,Flat Silver,898788,f
+77,Pearl Gold,AA7F2E,f
+78,Metallic Gold,DBAC34,f
+79,Metallic Silver,A5A9B4,f
+80,Sand Red,D67572,f
+82,Glow In Dark Opaque,D9D9D9,f
+83,Pearl Dark Gray,575857,f
+84,Dark Nougat,AD6140,f
+85,Medium Lilac,2C1577,f
+86,Light Brown,AA7D55,f
+87,Pearl Gold,AA7F2E,f
+88,Flesh,CC8E69,f
+89,Fabuland Blue,7DBFDD,f
+90,Bright Light Orange,F08F1C,f
+91,Dark Red,720E0F,f
+92,Nougat,AA7D55,f
+93,Very Light Bluish Gray,E6E3E0,f
+94,Glitter Trans-Purple,640061,t
+95,Glitter Trans-Neon Green,C0F500,t
+96,Very Light Orange,F3CF9B,f
+97,Light Salmon,F9B28A,f
+99,Light Aqua,CFEECF,f
+100,Bright Pink,FF9ECD,f
+101,Trans-Dark Blue,0020A0,t
+102,Medium Blue,5A93DB,f
+103,Light Gray,9BA19D,f
+104,Purple,81007B,f
+105,Bright Orange,FE8A18,f
+106,Warm Gold,DCA93A,f
+107,Bright Reddish Violet,720012,f
+110,Bright Bluish Green,017C29,f
+111,Transparent,EEEEEE,t
+112,Medium Violet,9391E4,f
+113,Trans-Medium Blue,CFE2F7,t
+114,Trans-Dark Pink,DF6695,t
+115,Metallic Green,899B5F,f
+116,Dust Blue,9BB7C4,f
+117,Trans-Very Lt Blue,C1DFF0,t
+118,Aqua,97D9B4,f
+119,Bright Yellowish-Green,DBB000,f
+120,Sienna,98381A,f
+121,Medium Yellow,FDC383,f
+124,Bright Reddish Orange,EE5434,f
+125,Light Orange,FFC700,f
+126,Trans-Blue Opal,68BCC5,t
+127,Pearl Gold,DCA93A,f
+128,Dark Nougat,AD6140,f
+131,Pearl Dark Gray,575857,f
+132,Speckle Black-Bronze,635F62,f
+133,Copper,AE7A59,f
+134,Pearl Sand Blue,7988A1,f
+135,Sand Blue-Violet,8990C4,f
+136,Flat Silver,898788,f
+137,Dark Blue,003152,f
+138,Dark Tan,958A73,f
+139,Copper,AE7A59,f
+140,Earth Blue,1B2A34,f
+141,Dark Green,184632,f
+143,Trans-Light Blue,AEEFEC,t
+148,Metallic Dark Gray,575857,f
+149,Dark Imperial Blue,003569,f
+150,Flat Dark Gold,B4883E,f
+151,Sand Yellow-Green,A3BD6A,f
+154,Dark Red,720E0F,f
+155,Sand Blue-Violet,8990C4,f
+156,Fabuland Orange,F9731E,f
+157,Glow In Dark White,D9D9D9,f
+158,Reddish Orange,CA4C0B,f
+168,Dark Nougat,AD6140,f
+176,Red Orange,CA4C0B,f
+178,Flat Gold,E5B73B,f
+179,Silver,898788,f
+180,Warm Gold,DCA93A,f
+182,Trans-Orange,F08F1C,t
+183,Pearl White,F2F3F2,f
+191,Bright Light Orange,F9A43A,f
+192,Reddish Brown,82422A,f
+194,Medium Stone Gray,A0A5A9,f
+195,Dark Royal Blue,1A3678,f
+196,Bright Orange,FE8A18,f
+197,Dark Olive Green,69723E,f
+198,Medium Lilac,2C1577,f
+199,Dark Stone Gray,535556,f
+200,Lemon Metallic,AC8900,f
+208,Light Stone Gray,E3E4DA,f
+209,Sand Blue,6074A1,f
+210,Metallic Gold,DBAC34,f
+212,Light Blue,B4D2E3,f
+216,Rust,B31004,f
+217,Light Nougat,F6D7B3,f
+218,Medium Lavender,AC78BA,f
+219,Lavender,E1D5ED,f
+220,Light Aqua,97D9B4,f
+221,Bright Pink,F45C40,f
+222,Aqua,ADC3C0,f
+223,White Glow,F5F3F2,f
+224,Bright Light Yellow,FFF03A,f
+225,Bright Light Orange,F9A43A,f
+226,Cool Yellow,FFE001,f
+232,Sky Blue,7DBFDD,f
+233,Aqua,97D9B4,f
+234,Bright Light Yellow,FFF03A,f
+235,Medium Lavender,AC78BA,f
+236,Lavender,E1D5ED,f
+237,Sand Blue,6074A1,f
+268,Medium Lilac,2C1577,f
+269,Medium Blue-Violet,5F547D,f
+270,Medium Green,73DCA1,f
+272,Dark Blue,003152,f
+273,Blue,0055BF,f
+283,Light Nougat,F6D7B3,f
+288,Dark Green,184632,f
+294,Glow In Dark Trans,BDC6AD,t
+295,Flamingo Pink,FC97AC,f
+297,Warm Gold,DCA93A,f
+308,Dark Brown,352100,f
+313,Maersk Blue,54A9C8,f
+320,Dark Red,720E0F,f
+321,Dark Azure,078BC9,f
+322,Medium Azure,36AEBF,f
+323,Light Aqua,9FC3E9,f
+324,Medium Salmon,EE9DC3,f
+325,Coral,FF698F,f
+326,Light Nougat,F6D7B3,f
+330,Olive Green,9B9A5A,f
+331,Medium Dark Flesh,CC702A,f
+335,Sand Red,D67572,f
+336,Reddish Gold,AC8900,f
+366,Bright Light Orange,F9A43A,f
+373,Sand Violet,845E84,f
+374,Pearl Very Light Gray,E6E3E0,f
+375,Metallic Silver,A5A9B4,f
+378,Sand Green,A0BCAC,f
+379,Sand Blue,6074A1,f
+383,Pearl White,F2F3F2,f
+406,Dark Blue,003152,f
+449,Purple,81007B,f
+450,Fabuland Brown,B67B50,f
+462,Bright Light Orange,F9A43A,f
+484,Dark Orange,A95500,f
+503,Very Light Gray,ABB3B2,f
+507,Metallic Green,899B5F,f

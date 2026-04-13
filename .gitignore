@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+env/
+
+# Output générés
+output/
+
+# Assets uploadés par l'utilisateur
+assets/
+
+# Streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+*.egg-info/
+dist/
+build/
